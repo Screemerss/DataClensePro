@@ -27,3 +27,13 @@ Questo è il modo più semplice e visivo.
 Esegui lo script:
 ```bash
 python data_clense_gui.py
+
+## ☕ Sostieni il progetto
+
+Se questo strumento ti è utile, puoi offrirmi un caffè: mi aiuta a continuare a sviluppare.
+
+[![Sostienimi su Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/screemerss)
+
+## 📄 Licenza
+
+Rilasciato con [licenza MIT](LICENSE). Di **screemerssoftware**.
